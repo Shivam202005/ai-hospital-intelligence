@@ -1,0 +1,5 @@
+admission_format,discharge_format,valid_date_pairs,negative_stays,chronologically_valid,month_matches,exclusive_los_matches,inclusive_los_matches
+DMY,DMY,11040,13,11027,9678,23,9423
+DMY,MDY,6441,2427,4014,9678,5,581
+MDY,DMY,6332,3311,3021,6613,2,550
+MDY,MDY,8632,32,8600,6613,9,6285

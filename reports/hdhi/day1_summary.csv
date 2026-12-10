@@ -1,0 +1,16 @@
+metric,value
+Raw admission records,15757.0
+Total columns,56.0
+Unique MRD identifiers,12244.0
+Missing MRD identifiers,0.0
+Repeated MRD identifiers,2598.0
+Exact duplicate rows,0.0
+Duplicates excluding SNO,882.0
+Original missing values,12120.0
+Additional invalid medical measurements,840.0
+Mean LOS,6.42
+Median LOS,5.0
+Minimum LOS,1.0
+Maximum LOS,98.0
+Emergency records,10924.0
+OPD records,4833.0

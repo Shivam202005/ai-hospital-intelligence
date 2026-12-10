@@ -1,0 +1,9 @@
+feature,original_dtype,original_missing,non_numeric_values,valid_numeric_values,total_missing,missing_percentage
+bnp,str,8441,640,6676,9081,57.63
+ef,str,1505,94,14158,1599,10.15
+glucose,str,863,82,14812,945,6.0
+platelets,str,285,9,15463,294,1.87
+tlc,str,286,4,15467,290,1.84
+hb,str,252,4,15501,256,1.62
+creatinine,str,247,4,15506,251,1.59
+urea,str,241,3,15513,244,1.55
