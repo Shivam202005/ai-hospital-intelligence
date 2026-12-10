@@ -1,0 +1,9 @@
+feature,original_dtype,original_missing,non_numeric_values,valid_numeric_values
+hb,str,252,4,15501
+tlc,str,286,4,15467
+platelets,str,285,9,15463
+glucose,str,863,82,14812
+urea,str,241,3,15513
+creatinine,str,247,4,15506
+bnp,str,8441,640,6676
+ef,str,1505,94,14158
