@@ -1,0 +1,9 @@
+filename,records,columns,file_size_kb,status
+hdhi_strict_cleaned.csv,14812,63,3353.6,verified
+hdhi_extended_cleaned.csv,14844,63,3360.97,verified
+hdhi_clinical_modeling.csv,13881,63,3144.05,verified
+hdhi_patient_flow.csv,14341,4,463.99,verified
+hdhi_extended_patient_flow.csv,14373,4,465.03,verified
+hdhi_clinical_review.csv,931,63,210.21,verified
+hdhi_removed_duplicates.csv,882,61,184.41,verified
+hdhi_unresolved_dates.csv,31,61,6.65,verified

@@ -1,0 +1,6 @@
+dataset,records,columns,missing_patient_ids,missing_admission_dates,missing_discharge_dates,chronology_errors,invalid_calendar_los,calendar_los_mismatches,redundant_admission_identities
+strict_master,14812,63,0,0,0,0,0,0,471
+extended_master,14844,63,0,0,0,0,0,0,471
+clinical_modeling,13881,63,0,0,0,0,0,0,0
+patient_flow,14341,4,0,0,0,0,0,0,0
+extended_patient_flow,14373,4,0,0,0,0,0,0,0

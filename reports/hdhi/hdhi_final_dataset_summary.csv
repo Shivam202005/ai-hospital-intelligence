@@ -1,0 +1,10 @@
+dataset,records,percentage_of_raw
+Original raw dataset,15757,100.0
+Strict cleaned master,14812,94.0
+Extended cleaned master,14844,94.21
+Clinical modeling dataset,13881,88.09
+Clinical review records,931,5.91
+Patient-flow dataset,14341,91.01
+Extended patient-flow dataset,14373,91.22
+Removed redundant records,882,5.6
+Unresolved date records,31,0.2
