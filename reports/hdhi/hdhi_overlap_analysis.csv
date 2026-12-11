@@ -1,0 +1,5 @@
+metric,value
+total_patient_flow_records,14341
+overlapping_stays,23
+same_day_transitions,32
+affected_patient_identifiers,22

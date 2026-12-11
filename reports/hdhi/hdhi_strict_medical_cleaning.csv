@@ -1,0 +1,9 @@
+feature,original_missing,additional_invalid_values,final_missing,missing_percentage
+hb,247,4,251,1.69
+tlc,279,4,283,1.91
+platelets,279,9,288,1.94
+glucose,846,82,928,6.27
+urea,239,3,242,1.63
+creatinine,244,4,248,1.67
+bnp,8045,638,8683,58.62
+ef,1427,94,1521,10.27
