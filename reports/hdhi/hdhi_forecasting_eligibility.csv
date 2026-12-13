@@ -1,0 +1,4 @@
+forecasting_strategy,eligible_days
+Admission forecasting,730
+Occupancy forecasting - primary warm-up,700
+Occupancy forecasting - conservative warm-up,632

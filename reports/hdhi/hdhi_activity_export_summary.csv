@@ -1,0 +1,6 @@
+filename,rows,columns,file_size_kb
+hdhi_daily_activity_strict.csv,753,21,63.15
+hdhi_daily_activity_extended.csv,753,21,63.16
+hdhi_daily_forecasting_strict.csv,730,19,53.47
+hdhi_daily_forecasting_extended.csv,730,19,53.48
+hdhi_daily_activity_sensitivity.csv,753,8,23.76

@@ -1,0 +1,6 @@
+metric,strict_observation_mean,extended_observation_mean,full_cohort_total_difference,observation_days_affected,mean_daily_absolute_difference,maximum_daily_absolute_difference,observation_percentage_change
+cohort_admissions,19.6452,19.689,32,21,0.0438,3,0.2231
+cohort_discharges,19.5411,19.5849,32,21,0.0438,6,0.2243
+estimated_eod_occupancy,104.8904,105.3014,300,100,0.411,16,0.3918
+inclusive_bed_day_proxy,124.4315,124.8863,332,103,0.4548,16,0.3655
+unique_patient_eod_occupancy,104.7644,105.1753,300,100,0.411,16,0.3923

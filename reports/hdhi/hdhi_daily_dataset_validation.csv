@@ -1,0 +1,3 @@
+dataset,row_count,column_count,missing_values,duplicate_dates,calendar_gaps,dates_outside_observation,negative_count_values,classification_mismatches,occupancy_relationship_mismatches,unique_patient_occupancy_violations
+strict,730,19,0,0,0,0,0,0,0,0
+extended,730,19,0,0,0,0,0,0,0,0

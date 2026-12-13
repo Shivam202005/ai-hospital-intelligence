@@ -1,0 +1,3 @@
+dataset,total_cohort_admissions,total_cohort_discharges,observation_admissions,observation_discharges,followup_cohort_admissions,followup_cohort_discharges,remaining_stays_at_observation_end
+strict,14341,14341,14341,14265,0,76,76
+extended,14373,14373,14373,14297,0,76,76

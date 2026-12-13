@@ -1,0 +1,3 @@
+dataset,total_stays,unique_patient_ids,overlapping_stays,patients_with_overlaps,same_day_transitions
+strict,14341,12198,23,22,32
+extended,14373,12222,23,22,32

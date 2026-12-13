@@ -1,0 +1,5 @@
+admission_class,strict_count,extended_count,strict_percentage,extended_percentage
+Emergency,9916,9940,69.14,69.16
+OPD,4282,4290,29.86,29.85
+Ambiguous,143,143,1.0,0.99
+Unknown,0,0,0.0,0.0

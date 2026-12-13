@@ -1,0 +1,3 @@
+dataset,daily_flow_mismatches,negative_occupancy_days,final_cohort_occupancy,eod_bed_day_difference,inclusive_bed_day_difference,cutoff_occupancy_difference,admission_discharge_difference
+strict,0,0,0,0,0,0,0
+extended,0,0,0,0,0,0,0

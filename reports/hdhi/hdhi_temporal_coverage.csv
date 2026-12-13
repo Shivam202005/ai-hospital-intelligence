@@ -1,0 +1,3 @@
+dataset,first_admission,last_admission,first_discharge,last_discharge,admission_window_days,reconstruction_window_days
+strict_patient_flow,2017-04-01,2019-03-31,2017-04-02,2019-04-23,730,753
+extended_patient_flow,2017-04-01,2019-03-31,2017-04-02,2019-04-23,730,753
