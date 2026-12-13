@@ -1,0 +1,13 @@
+dataset,rows,predictors,validation_passed
+admissions_1d,701,47,True
+admissions_3d,699,47,True
+admissions_7d,695,47,True
+occupancy_1d,671,73,True
+occupancy_3d,669,73,True
+occupancy_7d,665,73,True
+occupancy_conservative_1d,603,73,True
+occupancy_extended_1d,671,73,True
+occupancy_conservative_3d,601,73,True
+occupancy_extended_3d,669,73,True
+occupancy_conservative_7d,597,73,True
+occupancy_extended_7d,665,73,True

@@ -1,0 +1,8 @@
+day_of_week,observation_days,mean_admissions,median_admissions,std_admissions,mean_emergency,mean_opd,mean_discharges
+Monday,73,22.986,23.0,7.355,14.37,8.329,18.548
+Tuesday,73,21.178,21.0,6.356,13.849,7.055,19.26
+Wednesday,73,18.863,18.0,6.628,12.918,5.726,20.11
+Thursday,73,18.671,18.0,5.711,12.411,5.973,19.973
+Friday,72,19.375,19.0,6.283,13.222,5.875,20.333
+Saturday,73,17.904,18.0,5.986,12.534,5.055,18.548
+Sunday,73,13.507,13.0,4.998,11.0,2.288,14.123

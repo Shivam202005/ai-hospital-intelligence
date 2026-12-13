@@ -1,0 +1,14 @@
+filename,shape_verified,columns_verified,values_verified
+hdhi_los_model_ready.csv,True,True,True
+hdhi_forecast_admissions_1d.csv,True,True,True
+hdhi_forecast_admissions_3d.csv,True,True,True
+hdhi_forecast_admissions_7d.csv,True,True,True
+hdhi_forecast_occupancy_1d.csv,True,True,True
+hdhi_forecast_occupancy_3d.csv,True,True,True
+hdhi_forecast_occupancy_7d.csv,True,True,True
+hdhi_forecast_occupancy_conservative_1d.csv,True,True,True
+hdhi_forecast_occupancy_extended_1d.csv,True,True,True
+hdhi_forecast_occupancy_conservative_3d.csv,True,True,True
+hdhi_forecast_occupancy_extended_3d.csv,True,True,True
+hdhi_forecast_occupancy_conservative_7d.csv,True,True,True
+hdhi_forecast_occupancy_extended_7d.csv,True,True,True

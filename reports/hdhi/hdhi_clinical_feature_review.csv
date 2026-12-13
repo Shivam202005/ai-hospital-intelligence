@@ -1,0 +1,64 @@
+column,status,reason
+sno,metadata_only,Identifier or calendar source
+patient_id,metadata_only,Identifier or calendar source
+admission_date,metadata_only,Identifier or calendar source
+discharge_date,excluded,Target or post-admission information
+age,primary_predictor,Likely available at admission
+gender,primary_predictor,Likely available at admission
+residence,primary_predictor,Likely available at admission
+admission_type,primary_predictor,Likely available at admission
+month_year,metadata_only,Identifier or calendar source
+los_days,excluded,Target or post-admission information
+icu_days,excluded,Target or post-admission information
+outcome,excluded,Target or post-admission information
+smoking,conditional,Admission-time availability unverified
+alcohol,conditional,Admission-time availability unverified
+dm,conditional,Admission-time availability unverified
+htn,conditional,Admission-time availability unverified
+cad,conditional,Admission-time availability unverified
+prior_cmp,conditional,Admission-time availability unverified
+ckd,conditional,Admission-time availability unverified
+hb,conditional,Admission-time availability unverified
+tlc,conditional,Admission-time availability unverified
+platelets,conditional,Admission-time availability unverified
+glucose,conditional,Admission-time availability unverified
+urea,conditional,Admission-time availability unverified
+creatinine,conditional,Admission-time availability unverified
+bnp,conditional,Admission-time availability unverified
+raised_cardiac_enzymes,conditional,Admission-time availability unverified
+ef,conditional,Admission-time availability unverified
+severe_anaemia,conditional,Admission-time availability unverified
+anaemia,conditional,Admission-time availability unverified
+stable_angina,conditional,Admission-time availability unverified
+acs,conditional,Admission-time availability unverified
+stemi,conditional,Admission-time availability unverified
+atypical_chest_pain,conditional,Admission-time availability unverified
+heart_failure,conditional,Admission-time availability unverified
+hfref,conditional,Admission-time availability unverified
+hfnef,conditional,Admission-time availability unverified
+valvular,conditional,Admission-time availability unverified
+chb,conditional,Admission-time availability unverified
+sss,conditional,Admission-time availability unverified
+aki,conditional,Admission-time availability unverified
+cva_infract,conditional,Admission-time availability unverified
+cva_bleed,conditional,Admission-time availability unverified
+af,conditional,Admission-time availability unverified
+vt,conditional,Admission-time availability unverified
+psvt,conditional,Admission-time availability unverified
+congenital,conditional,Admission-time availability unverified
+uti,conditional,Admission-time availability unverified
+neuro_cardiogenic_syncope,conditional,Admission-time availability unverified
+orthostatic,conditional,Admission-time availability unverified
+infective_endocarditis,conditional,Admission-time availability unverified
+dvt,conditional,Admission-time availability unverified
+cardiogenic_shock,conditional,Admission-time availability unverified
+shock,conditional,Admission-time availability unverified
+pulmonary_embolism,conditional,Admission-time availability unverified
+chest_infection,conditional,Admission-time availability unverified
+admission_date_raw,metadata_only,Identifier or calendar source
+discharge_date_raw,excluded,Target or post-admission information
+recorded_los_days,excluded,Target or post-admission information
+calendar_los_days,excluded,Target or post-admission information
+date_resolution_status,excluded,Retrospective data quality information
+repeated_admission_identity,excluded,Retrospective data quality information
+conflicting_admission_identity,excluded,Retrospective data quality information

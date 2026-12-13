@@ -1,0 +1,4 @@
+partition,start_date,end_date,calendar_days
+train,2017-04-01,2018-08-23,510
+validation,2018-08-24,2018-12-11,110
+test,2018-12-12,2019-03-31,110

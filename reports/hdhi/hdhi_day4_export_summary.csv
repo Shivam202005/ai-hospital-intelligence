@@ -1,0 +1,14 @@
+filename,rows,columns,file_size_kb
+hdhi_los_model_ready.csv,13881,13,820.28
+hdhi_forecast_admissions_1d.csv,701,52,356.69
+hdhi_forecast_admissions_3d.csv,699,52,355.75
+hdhi_forecast_admissions_7d.csv,695,52,353.79
+hdhi_forecast_occupancy_1d.csv,671,78,526.37
+hdhi_forecast_occupancy_3d.csv,669,78,524.82
+hdhi_forecast_occupancy_7d.csv,665,78,521.78
+hdhi_forecast_occupancy_conservative_1d.csv,603,78,473.29
+hdhi_forecast_occupancy_extended_1d.csv,671,78,526.88
+hdhi_forecast_occupancy_conservative_3d.csv,601,78,471.77
+hdhi_forecast_occupancy_extended_3d.csv,669,78,525.33
+hdhi_forecast_occupancy_conservative_7d.csv,597,78,468.72
+hdhi_forecast_occupancy_extended_7d.csv,665,78,522.29

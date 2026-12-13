@@ -1,0 +1,16 @@
+metric,value
+total_stays,9185.0
+mean_los,6.3043
+median_los,5.0
+std_los,5.0074
+minimum_los,1.0
+maximum_los,98.0
+q1_los,3.0
+q3_los,8.0
+p90_los,12.0
+p95_los,15.0
+p99_los,25.0
+skewness,3.3726
+stays_above_14_days,510.0
+stays_above_30_days,51.0
+stays_above_60_days,1.0

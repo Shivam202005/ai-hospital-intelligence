@@ -1,0 +1,16 @@
+metric,value
+observation_days,730.0
+training_calendar_days,510.0
+validation_calendar_days,110.0
+test_calendar_days,110.0
+clinical_total_stays,13881.0
+clinical_training_stays,9185.0
+clinical_validation_stays,2032.0
+clinical_test_stays,2442.0
+clinical_training_labels_pending,117.0
+clinical_primary_predictors,7.0
+training_mean_los,6.3043
+training_median_los,5.0
+primary_forecast_datasets,6.0
+sensitivity_forecast_datasets,6.0
+total_exported_datasets,13.0
