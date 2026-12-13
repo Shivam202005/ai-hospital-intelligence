@@ -1,0 +1,3 @@
+is_weekend,observation_days,mean_admissions,mean_emergency,mean_opd,mean_discharges,day_type
+False,364,20.217,13.354,6.593,19.643,Weekday
+True,146,15.705,11.767,3.671,16.336,Weekend

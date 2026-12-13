@@ -1,0 +1,7 @@
+dataset,strategy,observation_days,mean_occupancy,median_occupancy,std_occupancy,minimum_occupancy,maximum_occupancy,p95_occupancy
+strict,no_warmup,510,100.651,101.5,24.424,30,163,143.0
+strict,primary_30_day,480,103.002,103.0,22.264,50,163,144.0
+strict,conservative_98_day,412,102.949,102.0,23.732,50,163,146.45
+extended,no_warmup,510,101.071,101.5,24.286,30,164,143.0
+extended,primary_30_day,480,103.448,103.0,22.056,53,164,145.0
+extended,conservative_98_day,412,103.468,102.0,23.504,53,164,146.45

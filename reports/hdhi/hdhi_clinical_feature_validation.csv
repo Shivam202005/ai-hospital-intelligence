@@ -1,0 +1,8 @@
+check,value
+primary_predictor_count,7
+missing_targets,0
+non_positive_targets,0
+missing_primary_predictors,0
+unassigned_partitions,0
+training_label_cutoff_violations,0
+validation_label_cutoff_violations,0

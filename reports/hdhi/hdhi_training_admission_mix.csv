@@ -1,0 +1,5 @@
+admission_class,total_admissions,percentage
+Emergency,6579,68.162
+OPD,2936,30.419
+Ambiguous,137,1.419
+Unknown,0,0.0
