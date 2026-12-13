@@ -1,0 +1,3 @@
+dataset,total_records,missing_patient_ids,missing_admission_dates,missing_discharge_dates,missing_los_values,chronology_errors,non_positive_los,non_integer_los,calendar_los_mismatches,duplicate_admission_identities
+strict_patient_flow,14341,0,0,0,0,0,0,0,0,0
+extended_patient_flow,14373,0,0,0,0,0,0,0,0,0

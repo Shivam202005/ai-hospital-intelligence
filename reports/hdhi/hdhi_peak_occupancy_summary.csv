@@ -1,0 +1,7 @@
+dataset,metric,peak_value,first_peak_date,mean_daily_value,median_daily_value,p95_daily_value
+strict,estimated_eod_occupancy,163,2018-01-09,104.89,106.0,146.0
+strict,inclusive_bed_day_proxy,192,2018-01-05,124.43,125.5,172.0
+strict,unique_patient_eod_occupancy,163,2018-01-09,104.76,106.0,146.0
+extended,estimated_eod_occupancy,165,2019-01-25,105.3,106.0,146.55
+extended,inclusive_bed_day_proxy,195,2018-01-05,124.89,126.0,173.0
+extended,unique_patient_eod_occupancy,164,2018-01-07,105.18,106.0,146.55

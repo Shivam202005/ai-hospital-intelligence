@@ -1,0 +1,3 @@
+dataset,observation_days,total_admissions,mean_daily_admissions,median_daily_admissions,std_daily_admissions,minimum_daily_admissions,maximum_daily_admissions,zero_admission_days,peak_admission_date
+strict,730,14341,19.65,19.0,6.64,2,43,0,2019-01-25
+extended,730,14373,19.69,19.0,6.64,2,44,0,2019-01-25

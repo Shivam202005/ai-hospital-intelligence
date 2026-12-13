@@ -1,0 +1,6 @@
+filename,shape_verified,columns_verified,values_verified
+hdhi_daily_activity_strict.csv,True,True,True
+hdhi_daily_activity_extended.csv,True,True,True
+hdhi_daily_forecasting_strict.csv,True,True,True
+hdhi_daily_forecasting_extended.csv,True,True,True
+hdhi_daily_activity_sensitivity.csv,True,True,True

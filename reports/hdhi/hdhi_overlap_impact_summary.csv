@@ -1,0 +1,3 @@
+dataset,stay_based_eod_bed_days,unique_patient_eod_days,excess_eod_stay_days,observation_days_affected,maximum_daily_eod_difference,mean_daily_eod_difference,inclusive_presence_difference
+strict,76768,76676,92,84,2,0.126,147
+extended,77068,76976,92,84,2,0.126,147

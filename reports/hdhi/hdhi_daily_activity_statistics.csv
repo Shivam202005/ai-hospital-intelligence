@@ -1,0 +1,8 @@
+metric,count,mean,std,min,25%,50%,75%,max
+cohort_admissions,730.0,19.65,6.64,2.0,15.0,19.0,24.0,43.0
+cohort_discharges,730.0,19.54,6.53,0.0,15.0,19.0,24.0,48.0
+emergency_admissions,730.0,13.58,4.94,2.0,10.0,13.0,17.0,32.0
+opd_admissions,730.0,5.87,3.87,0.0,3.0,5.0,8.0,23.0
+estimated_eod_occupancy,730.0,104.89,23.41,30.0,91.0,106.0,118.0,163.0
+inclusive_bed_day_proxy,730.0,124.43,27.17,30.0,108.0,125.5,140.0,192.0
+unique_patient_eod_occupancy,730.0,104.76,23.38,29.0,91.0,106.0,118.0,163.0
