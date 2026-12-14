@@ -1,0 +1,6 @@
+model,prediction_count,serialization_verified,prediction_values_verified
+global_mean,2032,True,True
+global_median,2032,True,True
+admission_type_median,2032,True,True
+linear_regression,2032,True,True
+ridge_regression,2032,True,True

@@ -1,0 +1,16 @@
+metric,value
+training_samples,9185
+validation_samples,2032
+raw_predictors,7
+encoded_predictors,28
+statistical_baselines,3
+machine_learning_baselines,2
+total_baseline_models,5
+ridge_configurations_evaluated,6
+best_ridge_alpha,1000.0
+best_baseline_model,admission_type_median
+best_validation_mae,2.9872047244094486
+best_baseline_rmse,4.779899679374232
+best_baseline_bias,-0.5875984251968503
+artifact_models_verified,5
+test_evaluated,False

@@ -1,0 +1,7 @@
+metric,value
+raw_predictors,7
+encoded_predictors,28
+training_rows,9185
+validation_rows,2032
+missing_training_values,0
+missing_validation_values,0

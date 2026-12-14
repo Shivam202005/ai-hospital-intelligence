@@ -1,0 +1,57 @@
+{
+  "task": "clinical_los_regression",
+  "dataset": "hdhi_los_model_ready.csv",
+  "target": "calendar_los_days",
+  "features": [
+    "age",
+    "gender",
+    "residence",
+    "admission_type",
+    "admission_weekday",
+    "admission_month",
+    "admission_is_weekend"
+  ],
+  "numeric_features": [
+    "age"
+  ],
+  "categorical_features": [
+    "gender",
+    "residence",
+    "admission_type",
+    "admission_weekday",
+    "admission_month",
+    "admission_is_weekend"
+  ],
+  "training_samples": 9185,
+  "validation_samples": 2032,
+  "training_cutoff": "2018-08-23",
+  "validation_start": "2018-08-24",
+  "validation_cutoff": "2018-12-11",
+  "test_start": "2018-12-12",
+  "test_evaluated": false,
+  "encoded_feature_count": 28,
+  "ridge_alpha_candidates": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "best_ridge_alpha": 1000.0,
+  "selection_metric": "mae",
+  "selection_tiebreaker": "rmse",
+  "best_baseline": "admission_type_median",
+  "best_validation_mae": 2.9872047244094486,
+  "minimum_prediction_days": 1.0,
+  "prediction_rounding": false,
+  "bias_definition": "predicted_minus_actual",
+  "random_state": 42,
+  "versions": {
+    "python": "3.11.9",
+    "pandas": "3.0.5",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0"
+  }
+}

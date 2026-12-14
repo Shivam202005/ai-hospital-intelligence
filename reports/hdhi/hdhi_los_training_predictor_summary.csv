@@ -1,0 +1,8 @@
+feature,dtype,missing_count,unique_values
+age,int64,0,95
+gender,str,0,2
+residence,str,0,2
+admission_type,str,0,2
+admission_weekday,int64,0,7
+admission_month,int64,0,12
+admission_is_weekend,int64,0,2
