@@ -1,0 +1,108 @@
+{
+  "task": "clinical_los_regression",
+  "dataset": "hdhi_los_model_ready.csv",
+  "target": "calendar_los_days",
+  "features": [
+    "age",
+    "gender",
+    "residence",
+    "admission_type",
+    "admission_weekday",
+    "admission_month",
+    "admission_is_weekend"
+  ],
+  "numeric_features": [
+    "age"
+  ],
+  "categorical_features": [
+    "gender",
+    "residence",
+    "admission_type",
+    "admission_weekday",
+    "admission_month",
+    "admission_is_weekend"
+  ],
+  "training_samples": 9185,
+  "validation_samples": 2032,
+  "training_cutoff": "2018-08-23",
+  "validation_start": "2018-08-24",
+  "validation_cutoff": "2018-12-11",
+  "encoded_feature_count": 28,
+  "random_state": 42,
+  "n_jobs": 4,
+  "minimum_prediction": 1.0,
+  "prediction_rounding": false,
+  "hyperparameter_configurations": 36,
+  "advanced_model_count": 6,
+  "baseline_model_count": 5,
+  "best_parameters": {
+    "random_forest": {
+      "max_depth": 4,
+      "min_samples_leaf": 30
+    },
+    "xgboost_squared_error": {
+      "learning_rate": 0.03,
+      "max_depth": 2
+    },
+    "xgboost_absolute_error": {
+      "learning_rate": 0.03,
+      "max_depth": 2
+    },
+    "catboost_rmse": {
+      "depth": 3,
+      "learning_rate": 0.03
+    },
+    "catboost_mae": {
+      "depth": 4,
+      "learning_rate": 0.03
+    },
+    "gradient_boosting_quantile": {
+      "learning_rate": 0.03,
+      "max_depth": 2
+    }
+  },
+  "candidate_selection": [
+    {
+      "role": "individual_los",
+      "model": "catboost_mae",
+      "selection_metric": "mae",
+      "validation_value": 2.9690689951521922,
+      "selection_partition": "validation",
+      "test_evaluated": false
+    },
+    {
+      "role": "large_error_control",
+      "model": "random_forest",
+      "selection_metric": "rmse",
+      "validation_value": 4.761434934873294,
+      "selection_partition": "validation",
+      "test_evaluated": false
+    },
+    {
+      "role": "aggregate_bed_day_bias",
+      "model": "global_mean",
+      "selection_metric": "absolute_bed_day_error_pct",
+      "validation_value": 3.8956901503341523,
+      "selection_partition": "validation",
+      "test_evaluated": false
+    },
+    {
+      "role": "simple_reference",
+      "model": "admission_type_median",
+      "selection_metric": "mae",
+      "validation_value": 2.9872047244094486,
+      "selection_partition": "validation",
+      "test_evaluated": false
+    }
+  ],
+  "test_evaluated": false,
+  "versions": {
+    "python": "3.11.9",
+    "pandas": "3.0.5",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.1",
+    "xgboost": "3.2.0",
+    "catboost": "1.2.10",
+    "joblib": "1.6.0"
+  }
+}
