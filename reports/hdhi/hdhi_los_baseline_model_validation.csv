@@ -1,0 +1,6 @@
+model,training_prediction_count,validation_prediction_count,finite_predictions,minimum_los_constraint,validation_passed
+global_mean,9185,2032,True,True,True
+global_median,9185,2032,True,True,True
+admission_type_median,9185,2032,True,True,True
+linear_regression,9185,2032,True,True,True
+ridge_regression,9185,2032,True,True,True
