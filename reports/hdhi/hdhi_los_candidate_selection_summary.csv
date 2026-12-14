@@ -1,0 +1,5 @@
+role,model,selection_metric,validation_value,selection_partition,test_evaluated
+individual_los,catboost_mae,mae,2.9690689951521922,validation,False
+large_error_control,random_forest,rmse,4.761434934873294,validation,False
+aggregate_bed_day_bias,global_mean,absolute_bed_day_error_pct,3.8956901503341523,validation,False
+simple_reference,admission_type_median,mae,2.9872047244094486,validation,False

@@ -1,0 +1,7 @@
+model,prediction_count,maximum_prediction_difference,serialization_verified
+random_forest,2032,2.6645352591003757e-15,True
+xgboost_squared_error,2032,0.0,True
+xgboost_absolute_error,2032,0.0,True
+catboost_rmse,2032,0.0,True
+catboost_mae,2032,0.0,True
+gradient_boosting_quantile,2032,0.0,True

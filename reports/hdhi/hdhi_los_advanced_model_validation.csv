@@ -1,0 +1,7 @@
+model,training_prediction_count,validation_prediction_count,finite_predictions,minimum_los_constraint,validation_passed
+random_forest,9185,2032,True,True,True
+xgboost_squared_error,9185,2032,True,True,True
+xgboost_absolute_error,9185,2032,True,True,True
+catboost_rmse,9185,2032,True,True,True
+catboost_mae,9185,2032,True,True,True
+gradient_boosting_quantile,9185,2032,True,True,True
