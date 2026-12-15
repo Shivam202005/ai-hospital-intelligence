@@ -1,0 +1,170 @@
+{
+  "module": "hdhi_clinical_los",
+  "artifact_version": "1.0.0",
+  "deployment_status": "research_prototype",
+  "dataset": "HDHI Hospital Admissions 2017-2019",
+  "target": "calendar_los_days",
+  "target_definition": "Inclusive calendar length of stay",
+  "features": [
+    "age",
+    "gender",
+    "residence",
+    "admission_type",
+    "admission_weekday",
+    "admission_month",
+    "admission_is_weekend"
+  ],
+  "raw_input_fields": [
+    "age",
+    "gender",
+    "residence",
+    "admission_type",
+    "admission_date"
+  ],
+  "input_contract": {
+    "age": {
+      "type": "number",
+      "minimum": 4.0,
+      "maximum": 110.0
+    },
+    "gender": {
+      "type": "category",
+      "allowed_values": [
+        "F",
+        "M"
+      ]
+    },
+    "residence": {
+      "type": "category",
+      "allowed_values": [
+        "R",
+        "U"
+      ]
+    },
+    "admission_type": {
+      "type": "category",
+      "allowed_values": [
+        "E",
+        "O"
+      ]
+    },
+    "admission_date": {
+      "type": "date",
+      "format": "YYYY-MM-DD"
+    }
+  },
+  "model_roles": {
+    "individual_los": "catboost_mae",
+    "large_error_control": "random_forest",
+    "aggregate_bed_day_bias": "global_mean",
+    "simple_reference": "admission_type_median"
+  },
+  "training_samples": 9185,
+  "validation_samples": 2032,
+  "test_samples": 2442,
+  "training_cutoff": "2018-08-23",
+  "validation_cutoff": "2018-12-11",
+  "test_start": "2018-12-12",
+  "test_end": "2019-03-31",
+  "test_evaluated": true,
+  "model_retrained": false,
+  "test_based_model_selection": false,
+  "minimum_prediction_days": 1.0,
+  "prediction_rounding": false,
+  "interval_method": "Validation residual quantile",
+  "nominal_interval_coverage": 0.9,
+  "guaranteed_interval_coverage": false,
+  "interval_calibration": {
+    "global_mean": 5.304300489929233,
+    "global_median": 6.0,
+    "admission_type_median": 6.0,
+    "linear_regression": 5.905779189183926,
+    "ridge_regression": 5.739304894792529,
+    "random_forest": 5.824720837463514,
+    "xgboost_squared_error": 5.814162731170654,
+    "xgboost_absolute_error": 5.737390041351318,
+    "catboost_rmse": 5.799212966183504,
+    "catboost_mae": 5.573874800288986,
+    "gradient_boosting_quantile": 5.811941066820146
+  },
+  "frozen_model_results": [
+    {
+      "role": "individual_los",
+      "model": "catboost_mae",
+      "intended_use": "Experimental individual LOS estimation",
+      "selection_partition": "validation",
+      "test_mae": 3.0476066493742664,
+      "test_rmse": 4.69702324630707,
+      "test_r2": -0.005798373655833355,
+      "test_bed_day_error_pct": -15.049499878583825,
+      "test_interval_coverage_pct": 88.49303849303848,
+      "prolonged_stay_mae": 14.877323290520572,
+      "clinical_deployment_approved": false,
+      "candidate_reselected": false
+    },
+    {
+      "role": "large_error_control",
+      "model": "random_forest",
+      "intended_use": "Mean-oriented LOS estimation",
+      "selection_partition": "validation",
+      "test_mae": 3.1689858331004057,
+      "test_rmse": 4.610880568974561,
+      "test_r2": 0.030755698289069544,
+      "test_bed_day_error_pct": 0.5375477373164551,
+      "test_interval_coverage_pct": 89.35298935298935,
+      "prolonged_stay_mae": 13.83644441268897,
+      "clinical_deployment_approved": false,
+      "candidate_reselected": false
+    },
+    {
+      "role": "aggregate_bed_day_bias",
+      "model": "global_mean",
+      "intended_use": "Aggregate cohort bed-day estimation",
+      "selection_partition": "validation",
+      "test_mae": 3.266216506009647,
+      "test_rmse": 4.683516639898125,
+      "test_r2": -2.2208681292656962e-05,
+      "test_bed_day_error_pct": -0.3488782678025349,
+      "test_interval_coverage_pct": 89.59868959868959,
+      "prolonged_stay_mae": 14.148080462451725,
+      "clinical_deployment_approved": false,
+      "candidate_reselected": false
+    },
+    {
+      "role": "simple_reference",
+      "model": "admission_type_median",
+      "intended_use": "Statistical comparison baseline",
+      "selection_partition": "validation",
+      "test_mae": 3.0667485667485668,
+      "test_rmse": 4.729756639680087,
+      "test_r2": -0.019865970254249632,
+      "test_bed_day_error_pct": -15.075409411612403,
+      "test_interval_coverage_pct": 91.1138411138411,
+      "prolonged_stay_mae": 14.928571428571429,
+      "clinical_deployment_approved": false,
+      "candidate_reselected": false
+    }
+  ],
+  "clinical_use_approved": false,
+  "warnings": [
+    "Experimental model for research and hospital planning demonstrations only.",
+    "Not validated for clinical discharge decisions.",
+    "Prolonged hospital stays are substantially underestimated.",
+    "All evaluated prediction intervals missed every prolonged stay in the test cohort.",
+    "Prediction interval coverage is empirical and is not guaranteed for individual patients.",
+    "Historical single-centre cardiac hospital data; external and prospective validation required."
+  ],
+  "source_artifact_hashes": {
+    "hdhi_los_baseline_models.joblib": "f35d873a71331c7ed25b6b09196e0eb86e60141afb9ecde81c9bb4861b6cc56c",
+    "hdhi_los_advanced_models.joblib": "cb07e5dc38259915ece779badb88d1ea80b90956c42004c3328546b4f543e4a6"
+  },
+  "versions": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scikit_learn": "1.9.1",
+    "xgboost": "3.2.0",
+    "catboost": "1.2.10",
+    "joblib": "1.6.0"
+  }
+}

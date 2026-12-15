@@ -1,0 +1,5 @@
+role,model,intended_use,selection_partition,test_mae,test_rmse,test_r2,test_bed_day_error_pct,test_interval_coverage_pct,prolonged_stay_mae,clinical_deployment_approved,candidate_reselected
+individual_los,catboost_mae,Experimental individual LOS estimation,validation,3.0476066493742664,4.69702324630707,-0.005798373655833355,-15.049499878583825,88.49303849303848,14.877323290520572,False,False
+large_error_control,random_forest,Mean-oriented LOS estimation,validation,3.1689858331004057,4.610880568974561,0.030755698289069544,0.5375477373164551,89.35298935298935,13.83644441268897,False,False
+aggregate_bed_day_bias,global_mean,Aggregate cohort bed-day estimation,validation,3.266216506009647,4.683516639898125,-2.2208681292656962e-05,-0.3488782678025349,89.59868959868959,14.148080462451725,False,False
+simple_reference,admission_type_median,Statistical comparison baseline,validation,3.0667485667485668,4.729756639680087,-0.019865970254249632,-15.075409411612403,91.1138411138411,14.928571428571429,False,False

@@ -1,0 +1,9 @@
+role,model,partition,predictions,maximum_absolute_difference,verification_passed
+individual_los,catboost_mae,validation,2032,0.0,True
+individual_los,catboost_mae,test,2442,0.0,True
+large_error_control,random_forest,validation,2032,2.6645352591003757e-15,True
+large_error_control,random_forest,test,2442,2.6645352591003757e-15,True
+aggregate_bed_day_bias,global_mean,validation,2032,0.0,True
+aggregate_bed_day_bias,global_mean,test,2442,0.0,True
+simple_reference,admission_type_median,validation,2032,0.0,True
+simple_reference,admission_type_median,test,2442,0.0,True

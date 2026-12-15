@@ -1,0 +1,12 @@
+model,prediction_count,finite_predictions,minimum_prediction,maximum_prediction,minimum_los_constraint,verification_passed
+global_mean,2442,True,6.304300489929233,6.304300489929233,True,True
+global_median,2442,True,5.0,5.0,True,True
+admission_type_median,2442,True,4.0,6.0,True,True
+linear_regression,2442,True,3.093606463483553,8.726771137237648,True,True
+ridge_regression,2442,True,3.519400458685636,8.07753446037532,True,True
+random_forest,2442,True,4.289628890780707,9.293557023530507,True,True
+xgboost_squared_error,2442,True,4.0259575843811035,10.1188383102417,True,True
+xgboost_absolute_error,2442,True,3.279237747192383,6.9342570304870605,True,True
+catboost_rmse,2442,True,4.689325272772078,8.979695200451342,True,True
+catboost_mae,2442,True,3.6529580379758118,6.76166968211507,True,True
+gradient_boosting_quantile,2442,True,3.5267836890945237,6.95955219422127,True,True

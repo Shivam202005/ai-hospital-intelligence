@@ -1,0 +1,12 @@
+model,calibration_partition,calibration_samples,nominal_coverage,quantile_rank,interval_radius_days,unclipped_interval_width_days
+global_mean,validation,2032,0.9,1830,5.304300489929233,10.608600979858466
+global_median,validation,2032,0.9,1830,6.0,12.0
+admission_type_median,validation,2032,0.9,1830,6.0,12.0
+linear_regression,validation,2032,0.9,1830,5.905779189183926,11.811558378367852
+ridge_regression,validation,2032,0.9,1830,5.739304894792529,11.478609789585057
+random_forest,validation,2032,0.9,1830,5.824720837463514,11.649441674927028
+xgboost_squared_error,validation,2032,0.9,1830,5.814162731170654,11.628325462341309
+xgboost_absolute_error,validation,2032,0.9,1830,5.737390041351318,11.474780082702637
+catboost_rmse,validation,2032,0.9,1830,5.799212966183504,11.598425932367007
+catboost_mae,validation,2032,0.9,1830,5.573874800288986,11.147749600577972
+gradient_boosting_quantile,validation,2032,0.9,1830,5.811941066820146,11.623882133640292

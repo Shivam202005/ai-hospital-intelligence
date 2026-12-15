@@ -1,0 +1,8 @@
+analysis,expected_rows,actual_rows,models_verified,validation_passed
+residual_analysis,11,11,11,True
+admission_subgroups,22,22,11,True
+duration_subgroups,44,44,11,True
+prolonged_stay_analysis,11,11,11,True
+patient_subgroups,22,22,11,True
+interval_evaluation,11,11,11,True
+interval_subgroups,44,44,11,True
