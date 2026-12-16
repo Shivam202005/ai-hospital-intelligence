@@ -1,0 +1,7 @@
+horizon_days,partition,forecast_origins,models,predictions
+1,train,481,8,3848
+1,validation,110,8,880
+3,train,479,8,3832
+3,validation,108,8,864
+7,train,475,8,3800
+7,validation,104,8,832
