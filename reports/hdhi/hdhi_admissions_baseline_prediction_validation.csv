@@ -1,0 +1,17 @@
+check,passed
+expected_total_predictions,True
+no_missing_values,True
+unique_prediction_keys,True
+finite_numeric_values,True
+non_negative_predictions,True
+non_negative_actual_values,True
+all_models_present,True
+all_horizons_present,True
+eight_models_per_origin,True
+development_partitions_only,True
+correct_forecast_horizons,True
+actual_values_match_daily_history,True
+correct_signed_errors,True
+correct_absolute_errors,True
+correct_squared_errors,True
+no_test_predictions,True

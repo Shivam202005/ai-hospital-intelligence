@@ -1,0 +1,11 @@
+check,passed
+expected_row_count,True
+unique_dates,True
+chronological_order,True
+complete_daily_calendar,True
+no_missing_admission_counts,True
+finite_admission_counts,True
+non_negative_admissions,True
+integer_admission_counts,True
+correct_observation_start,True
+correct_observation_end,True
