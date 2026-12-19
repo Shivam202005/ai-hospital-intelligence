@@ -1,0 +1,7 @@
+horizon_days,model,status
+1,sarima_1,ok
+1,sarima_2,ok
+3,sarima_1,ok
+3,sarima_2,ok
+7,sarima_1,ok
+7,sarima_2,ok
