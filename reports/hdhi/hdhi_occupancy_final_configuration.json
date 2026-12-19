@@ -1,0 +1,28 @@
+{
+  "artifact_version": "1.0.0",
+  "task": "reconstructed_eod_occupancy_forecasting",
+  "deployment_status": "research_prototype",
+  "selected_models": {
+    "1": "patient_flow_km_weekday",
+    "3": "patient_flow_km_weekday",
+    "7": "moving_average_28"
+  },
+  "training_cutoff": "2018-08-23",
+  "validation_cutoff": "2018-12-11",
+  "test_evaluated": true,
+  "interval_radii": {
+    "1": 12.316856033314082,
+    "3": 17.67365749332606,
+    "7": 21.785714285714278
+  },
+  "nominal_coverage": 0.9,
+  "guaranteed_coverage": false,
+  "capacity_known": false,
+  "flow_input": "active stay ages at end of origin day",
+  "sensitivity_policy": "frozen strict model replay on alternate reconstructed cohorts; no refitting",
+  "warnings": [
+    "Historical cohort occupancy, not hospital-wide census or unconstrained demand.",
+    "Intervals calibrated on model-selection validation data; coverage not guaranteed.",
+    "Survival tail extrapolation and historical weekday admissions assumptions."
+  ]
+}
