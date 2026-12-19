@@ -1,0 +1,4 @@
+scenario,staffed_beds,current_occupancy_pct,target_occupancy_pct,revenue_per_bed_day,contribution_margin_pct,other_savings,software_cost,days,implementation_cost,additional_occupied_bed_days,incremental_gross_revenue,incremental_contribution,total_program_cost,net_modeled_benefit,scenario_roi_pct,currency,is_simulation
+no_improvement,150,70,70,5000,30,50000,25000,30,0,0.0,0.0,0.0,25000,25000.0,100.0,INR,True
+illustrative,150,70,75,5000,30,50000,25000,30,0,225.0,1125000.0,337500.0,25000,362500.0,1450.0,INR,True
+higher_target,150,70,80,5000,30,50000,25000,30,0,450.0,2250000.0,675000.0,25000,700000.0,2800.0,INR,True
