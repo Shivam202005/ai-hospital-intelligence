@@ -1,0 +1,14 @@
+# Integrated dashboard runtime. Reference environment: Python 3.11.9, macOS arm64.
+# Original Streamlit application and research notebooks have separate dependencies.
+-r hospintel/requirements.txt
+fastapi==0.115.12
+pydantic==2.14.1
+uvicorn==0.54.0
+httpx==0.28.1
+numpy==2.4.6
+pandas==3.0.5
+scikit-learn==1.9.1
+scipy==1.17.1
+joblib==1.6.0
+catboost==1.2.10
+xgboost==3.2.0
