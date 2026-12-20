@@ -1,0 +1,5 @@
+# Add to the existing project environment with its trained model dependencies.
+fastapi>=0.115,<1
+pydantic>=2.8,<3
+uvicorn>=0.30,<1
+httpx>=0.27,<0.29
