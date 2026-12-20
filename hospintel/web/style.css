@@ -6,3 +6,10 @@
 input:read-only:not([type=date]){background:#f1f6f8}
 button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #228caa;outline-offset:2px}
 button:disabled{opacity:.65;cursor:progress}
+[hidden]{display:none!important}
+.batchTabs{display:flex;gap:8px;margin:16px 0;flex-wrap:wrap}
+.batchTabs button[aria-pressed=false],#template{background:white;color:#145d5a;border:1px solid #b9cfcb}
+#batch label{display:block;margin:18px 0}
+#batchOutput .scroll{max-height:480px;overflow:auto}
+#batchOutput th{position:sticky;top:0;background:#edf6f5}
+@media print{.batchTabs,#batch{display:none}#batchOutput .scroll{max-height:none;overflow:visible}}

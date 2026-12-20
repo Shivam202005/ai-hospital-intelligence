@@ -98,10 +98,70 @@ async function stay(){
  bind('#stay',async d=>{const p=await api('los',d),b=p.prediction_interval;return grid(card('Calendar days',fmt(p.predicted_los_days),readable(p.model)),card('Nominal 90% interval',fmt(b.lower_days)+' – '+fmt(b.upper_days),'Historical coverage '+fmt(b.historical_test_coverage_pct)+'%'))+explain(p.explanation)+warn(p.warnings.join(' '))});
  bind('#cohort',async d=>{const p=await api('bed-days?count='+d.count);return grid(card('Total bed-days',fmt(p.estimated_total_bed_days),'Training mean '+fmt(p.estimated_mean_los_days)+' days'))+warn(p.warning)});
 }
+function downloadCSV(name,rows){
+ const csv=rows.map(row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+ a.download=name;
+ a.click();
+ setTimeout(()=>URL.revokeObjectURL(a.href),10000);
+}
+function setupBatch(spec){
+ const single=$('#uci'),singleResult=$('#uciResult');
+ const tabs=document.createElement('div');
+ tabs.className='batchTabs';
+ tabs.innerHTML='<button aria-pressed="true">Single encounter</button><button aria-pressed="false">CSV batch</button>';
+ single.before(tabs);
+ const panel=document.createElement('div');
+ panel.hidden=true;
+ panel.innerHTML=`<form id="batch">
+ <h2>Score a CSV file</h2>
+ <p>Use 1–500 synthetic encounters, UTF-8, up to 2 MiB. Keep all ${Object.keys(spec).length} columns. Use whole numbers for counts and the exact category codes from the form.</p>
+ <button type="button" class="secondary" id="template">Download sample CSV</button>
+ <label>CSV file<input required type="file" accept=".csv,text/csv" id="batchFile"></label>
+ <button type="submit">Score CSV</button>
+ <p class="note">The local server processes the file in memory. Results follow input order and omit input fields.</p></form>
+ <div id="batchOutput"></div>`;
+ view.append(panel);
+ const form=$('#batch'),file=$('#batchFile'),output=$('#batchOutput'),submit=form.querySelector('[type=submit]');
+ const signal=controller.signal;
+ const example=values(single);
+ $('#template').onclick=()=>downloadCSV('synthetic_encounters.csv',[Object.keys(spec),Object.values(example),Object.keys(spec).map(k=>k==='number_inpatient'?2:example[k])]);
+ [...tabs.children].forEach((button,i)=>button.onclick=()=>{
+  single.hidden=singleResult.hidden=!!i;
+  panel.hidden=!i;
+  $('#error').textContent='';
+  [...tabs.children].forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ });
+ file.onchange=()=>{output.replaceChildren();$('#error').textContent=''};
+ form.onsubmit=async event=>{
+  event.preventDefault();
+  output.replaceChildren();
+  const upload=file.files[0];
+  if(!upload)return;
+  file.disabled=submit.disabled=true;
+  output.textContent='Checking and scoring records…';
+  try{
+   if(upload.size>2097152)throw Error('CSV exceeds 2 MiB.');
+   const response=await fetch('/api/v1/readmission/batch',{method:'POST',headers:{'Content-Type':'text/csv'},body:upload,signal});
+   const data=await response.json();
+   if(!response.ok)throw Error(data.detail||'Batch scoring failed.');
+   const rows=data.results;
+   const flagged=rows.filter(r=>r.above_threshold).length;
+   output.innerHTML=grid(card('Records scored',rows.length),card('At or above threshold',flagged),card('Below threshold',rows.length-flagged),card('Saved threshold',fmt(100*data.threshold)+'%'))+
+    '<section><button id="downloadBatch">Download results CSV</button><p>30-day UCI model scores · synthetic encounters</p>'+
+    table(['Record','Score','Threshold comparison'],rows.map(r=>[r.record,fmt(100*r.probability)+'%',r.above_threshold?'At or above':'Below']))+'</section>';
+   output.querySelector('button').onclick=()=>downloadCSV('readmission_scores.csv',[
+    ['record','probability','threshold','above_threshold'],...rows.map(r=>[r.record,r.probability,data.threshold,r.above_threshold])]);
+  }catch(e){if(!signal.aborted)output.innerHTML=warn(e.message)}
+  finally{file.disabled=submit.disabled=false}
+ };
+}
 async function risk(){
  const spec=await api('readmission');
  const sample={age:'[60-70)',gender:'Female',time_in_hospital:4,num_lab_procedures:42,num_medications:12,number_diagnoses:6,admission_type_id:1,admission_source_id:7,discharge_disposition_id:1,diabetesMed:'Yes',change:'No',diag_1:'250',diag_2:'401',diag_3:'428'};
  view.innerHTML=warn('Separate US diabetes population. Synthetic defaults are for software testing. Review every field. This score is not a clinical recommendation.')+'<form id="uci"><div class="fields">'+Object.entries(spec).map(([k,v])=>v?select(readable(k),k,v,sample[k]??'No'):input(readable(k),k,sample[k]??0)).join('')+'</div><button>Score synthetic encounter</button></form><div id="uciResult"></div>';
+ setupBatch(spec);
  bind('#uci',async d=>{for(const [k,v] of Object.entries(spec))if(v)d[k]=v.find(x=>String(x)===d[k]);
  const r=await api('readmission',d);return grid(card('30-day model score',fmt(100*r.probability)+'%'),card('Saved threshold',fmt(100*r.threshold)+'%',r.above_threshold?'At or above threshold':'Below threshold'))+explain(r.explanation)});
 }

@@ -7,7 +7,9 @@ import math
 import joblib
 import pandas as pd
 import numpy as np
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
+from starlette.concurrency import run_in_threadpool
+from hospintel.batch import read_csv_body, score_csv
 from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.exceptions import RequestValidationError
@@ -267,6 +269,19 @@ def risk(data: dict):
     except Exception as exc:
         result['explanation_error'] = type(exc).__name__
     return result
+
+
+def batch_scores(text):
+    pipe, threshold = uci()
+    return score_csv(text, pipe, threshold, fields(pipe))
+
+
+@app.post(api+'/readmission/batch', openapi_extra={
+    "requestBody": {"required": True, "content": {"text/csv": {"schema": {"type": "string"}}}}
+})
+async def batch_readmission(request: Request):
+    text = await read_csv_body(request)
+    return await run_in_threadpool(batch_scores, text)
 
 
 REPORT = dict(admissions='admissions_final_test_metrics', occupancy='occupancy_final_test_metrics',
